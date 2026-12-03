@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "version": "19475ecc53f7b8d6",
+  "generated_at": "2026-12-03T13:39:22Z",
+  "osm_timestamp": "2026-12-03T13:37:06Z",
+  "region": "California (US-CA) plus 20 km",
+  "camera_count": 22363,
+  "with_direction": 21964,
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors",
+  "files": {
+    "geojson": {
+      "path": "19475ecc53f7b8d6/cameras.geojson.gz",
+      "bytes": 493018,
+      "sha256": "28db5bee609924954f162e97ef7ff214f75ec69a219a3b63cb1f32581d9f5408",
+      "compression": "gzip"
+    },
+    "sqlite": {
+      "path": "19475ecc53f7b8d6/cameras.sqlite.gz",
+      "bytes": 1042309,
+      "sha256": "935c53566beaec6080569e1a695b31b6b93a175892068b850e0396dd93964470",
+      "compression": "gzip"
+    },
+    "boundary": {
+      "path": "19475ecc53f7b8d6/california.geojson",
+      "bytes": 16650,
+      "sha256": "311d3c1c634454a9eb75c8dac31fffddd9cf243eb5e02daf5b84b508f533313f"
+    }
+  }
+}
